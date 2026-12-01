@@ -2,6 +2,172 @@
 
 Documentation updates from [Claude Code docs](https://code.claude.com).
 
+## 2026-12-01
+
+### Modified
+- `admin-setup.md`
+  - Content updated
+- `secure-deployment.md`
+  - Content updated
+- `typescript.md`
+  - Content updated
+- `agent-view.md`
+  - Content updated
+- `agents.md`
+  - Content updated
+- `changelog.md`
+  - Content updated
+- `channels.md`
+  - Content updated
+- `claude-code-on-the-web.md`
+  - Content updated
+- `claude-projects.md`
+  - New section: "What you can do with a project"
+  - New section: "Turn Projects on for your organization"
+- `claude-tag.md`
+  - Content updated
+- `cli-reference.md`
+  - Content updated
+- `cloud-environments.md`
+  - Content updated
+- `code-mode.md`
+  - Content updated
+- `code-review-local.md`
+  - Content updated
+- `computer-use.md`
+  - Content updated
+- `costs.md`
+  - Content updated
+- `debug-your-config.md`
+  - Content updated
+- `desktop.md`
+  - Content updated
+- `env-vars.md`
+  - Content updated
+- `errors.md`
+  - Content updated
+- `fast-mode.md`
+  - Content updated
+- `feature-availability.md`
+  - Content updated
+- `fullscreen.md`
+  - Content updated
+- `glossary.md`
+  - Content updated
+- `goal.md`
+  - Content updated
+- `headless.md`
+  - Content updated
+- `hooks-guide.md`
+  - Content updated
+- `hooks.md`
+  - Content updated
+- `interactive-mode.md`
+  - Content updated
+- `managed-settings.md`
+  - Content updated
+- `mcp.md`
+  - Content updated
+- `memory.md`
+  - Content updated
+- `mobile.md`
+  - Content updated
+- `model-config.md`
+  - Content updated
+- `output-styles.md`
+  - Content updated
+- `permission-modes.md`
+  - Content updated
+- `permissions.md`
+  - Content updated
+- `platforms.md`
+  - Content updated
+- `cli-reference.md`
+  - Content updated
+- `code-intelligence.md`
+  - Content updated
+- `components.md`
+  - Content updated
+- `create-marketplace.md`
+  - Content updated
+- `manifest-reference.md`
+  - Content updated
+- `marketplace-reference.md`
+  - Content updated
+- `admin.md`
+  - Content updated
+- `api.md`
+  - Content updated
+- `create.md`
+  - Content updated
+- `events.md`
+  - Content updated
+- `gallery.md`
+  - Content updated
+- `interface.md`
+  - Content updated
+- `overview.md`
+  - Content updated
+- `reference.md`
+  - New section: "Look up an event, method, or prop"
+  - New section: "Telemetry"
+  - New section: "Send a changed system prompt section or tool description with `breakPromptCache`"
+  - New section: "Send a changed tool list"
+  - New section: "Subagent starts"
+  - New section: "Mods API calls"
+  - New section: "Skip other mods' hooks with `next.to`"
+  - New section: "Namespaces you add"
+  - New section: "File writes"
+  - New section: "Related resources"
+  - Removed section: "The hook function"
+  - Removed section: "Events"
+  - Removed section: "Mods API methods"
+  - Removed section: "Settings and environment variables"
+  - Removed section: "Commands"
+- `test.md`
+  - Content updated
+- `troubleshoot.md`
+  - Content updated
+- `org.md`
+  - Content updated
+- `prompt-caching.md`
+  - Content updated
+- `remote-control.md`
+  - Content updated
+- `routines.md`
+  - Content updated
+- `scheduled-tasks.md`
+  - Content updated
+- `security-guidance.md`
+  - Content updated
+- `server-managed-settings.md`
+  - Content updated
+- `sessions.md`
+  - Content updated
+- `settings-example.md`
+  - Content updated
+- `settings-reference.md`
+  - Content updated
+- `settings.md`
+  - Content updated
+- `skills.md`
+  - Removed section: "Usage"
+  - Removed section: "What the visualization shows"
+- `sub-agents.md`
+  - Content updated
+- `terminal-config.md`
+  - Content updated
+- `tools-reference.md`
+  - Content updated
+- `troubleshoot-install.md`
+  - Content updated
+- `vs-code.md`
+  - Content updated
+- `worktrees.md`
+  - Content updated
+- `zero-data-retention.md`
+  - Content updated
+
 ## 2026-11-30
 
 ### Modified
