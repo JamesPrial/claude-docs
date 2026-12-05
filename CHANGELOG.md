@@ -2,6 +2,106 @@
 
 Documentation updates from [Claude Code docs](https://code.claude.com).
 
+## 2026-12-05
+
+### Modified
+- `agent-loop.md`
+  - Content updated
+- `configuration.md`
+  - Content updated
+- `observability.md`
+  - Content updated
+- `quickstart.md`
+  - Content updated
+- `skills.md`
+  - Content updated
+- `subagents.md`
+  - Content updated
+- `typescript.md`
+  - Content updated
+- `user-input.md`
+  - Content updated
+- `agent-view.md`
+  - Content updated
+- `approvals-github-rules.md`
+  - Content updated
+- `approvals-policy.md`
+  - Content updated
+- `approvals-pull-requests.md`
+  - Content updated
+- `changelog.md`
+  - Content updated
+- `channels-reference.md`
+  - Content updated
+- `claude-apps-gateway-config.md`
+  - Content updated
+- `claude-apps-gateway-deploy.md`
+  - Content updated
+- `claude-tag.md`
+  - Content updated
+- `computer-use.md`
+  - Content updated
+- `desktop-wsl.md`
+  - Content updated
+- `desktop.md`
+  - Content updated
+- `env-vars.md`
+  - Content updated
+- `errors.md`
+  - Content updated
+- `feature-availability.md`
+  - Content updated
+- `features-overview.md`
+  - Content updated
+- `headless.md`
+  - Content updated
+- `hooks-guide.md`
+  - Content updated
+- `hooks.md`
+  - Content updated
+- `managed-settings.md`
+  - Content updated
+- `mcp.md`
+  - Content updated
+- `memory.md`
+  - Content updated
+- `model-config.md`
+  - Content updated
+- `monitoring-usage.md`
+  - Content updated
+- `permission-modes.md`
+  - Content updated
+- `platforms.md`
+  - Content updated
+- `host-marketplace.md`
+  - Content updated
+- `loading.md`
+  - Content updated
+- `admin.md`
+  - Content updated
+- `api.md`
+  - Content updated
+- `create.md`
+  - Content updated
+- `events.md`
+  - Content updated
+- `org.md`
+  - Content updated
+- `prompt-caching.md`
+  - Content updated
+- `routines.md`
+  - Content updated
+- `server-managed-settings.md`
+  - Content updated
+- `sessions.md`
+  - Content updated
+- `settings-reference.md`
+  - Content updated
+- `skills.md`
+  - Content updated
+- `tools-reference.md`
+  - Content updated
+
 ## 2026-12-04
 
 ### Modified
