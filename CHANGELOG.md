@@ -2,6 +2,26 @@
 
 Documentation updates from [Claude Code docs](https://code.claude.com).
 
+## 2026-12-07
+
+### Modified
+- `claude-tag.md`
+  - Content updated
+- `code-mode.md`
+  - Content updated
+- `env-vars.md`
+  - Content updated
+- `errors.md`
+  - Content updated
+- `mcp.md`
+  - Content updated
+- `permission-modes.md`
+  - Content updated
+- `sessions.md`
+  - Content updated
+- `ship-command-troubleshooting.md`
+  - Content updated
+
 ## 2026-12-06
 
 ### Modified
