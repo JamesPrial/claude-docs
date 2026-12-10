@@ -2,6 +2,244 @@
 
 Documentation updates from [Claude Code docs](https://code.claude.com).
 
+## 2026-12-10
+
+### Added
+- `vs-code-guide.md` - Use the VS Code extension
+- `vs-code-settings.md` - VS Code extension settings and shortcuts
+- `vs-code-troubleshooting.md` - Troubleshoot the VS Code extension
+
+### Modified
+- `accessibility.md`
+  - Content updated
+- `python.md`
+  - Content updated
+- `secure-deployment.md`
+  - Content updated
+- `subagents.md`
+  - Content updated
+- `typescript.md`
+  - Content updated
+- `agent-view.md`
+  - Content updated
+- `amazon-bedrock.md`
+  - Content updated
+- `artifacts.md`
+  - Content updated
+- `auto-mode-classifier-billing.md`
+  - Content updated
+- `auto-mode-config.md`
+  - Content updated
+- `best-practices.md`
+  - Content updated
+- `champion-kit.md`
+  - Content updated
+- `changelog.md`
+  - Content updated
+- `checkpointing.md`
+  - Content updated
+- `chrome.md`
+  - Content updated
+- `claude-apps-gateway-config.md`
+  - Content updated
+- `claude-apps-gateway.md`
+  - Content updated
+- `claude-code-on-the-web.md`
+  - Content updated
+- `claude-directory.md`
+  - Content updated
+- `claude-projects.md`
+  - Content updated
+- `claude-security.md`
+  - Content updated
+- `claude-tag.md`
+  - Content updated
+- `cloud-environments.md`
+  - Content updated
+- `code-review-costs.md`
+  - Content updated
+- `communications-kit.md`
+  - Content updated
+- `computer-use.md`
+  - Content updated
+- `context-window.md`
+  - Content updated
+- `costs.md`
+  - Content updated
+- `deep-links.md`
+  - Content updated
+- `desktop-linux.md`
+  - Content updated
+- `desktop-quickstart.md`
+  - Content updated
+- `desktop-scheduled-tasks.md`
+  - Content updated
+- `desktop.md`
+  - Content updated
+- `env-vars.md`
+  - Content updated
+- `errors.md`
+  - Content updated
+- `fast-mode.md`
+  - Content updated
+- `fullscreen.md`
+  - Content updated
+- `github-enterprise-server.md`
+  - Content updated
+- `gitlab-ci-cd.md`
+  - Content updated
+- `glossary.md`
+  - Content updated
+- `google-vertex-ai.md`
+  - Content updated
+- `headless.md`
+  - Content updated
+- `hooks-guide.md`
+  - Content updated
+- `hooks.md`
+  - Content updated
+- `how-claude-code-works.md`
+  - Content updated
+- `interactive-mode.md`
+  - Content updated
+- `jetbrains.md`
+  - Content updated
+- `llm-gateway-connect.md`
+  - Content updated
+- `managed-mcp.md`
+  - Content updated
+- `managed-settings.md`
+  - Content updated
+- `mcp-quickstart.md`
+  - Content updated
+- `mcp.md`
+  - Content updated
+- `microsoft-foundry.md`
+  - Content updated
+- `mobile.md`
+  - Content updated
+- `model-config.md`
+  - Content updated
+- `monitoring-usage.md`
+  - Content updated
+- `network-config.md`
+  - Content updated
+- `output-styles.md`
+  - Content updated
+- `overview.md`
+  - Content updated
+- `permission-modes.md`
+  - Content updated
+- `permissions.md`
+  - Content updated
+- `plugin-evals.md`
+  - Content updated
+- `anthropic-marketplaces.md`
+  - Content updated
+- `cli-reference.md`
+  - Content updated
+- `code-intelligence.md`
+  - Content updated
+- `components.md`
+  - Content updated
+- `create-marketplace.md`
+  - Content updated
+- `create.md`
+  - Content updated
+- `host-marketplace.md`
+  - Content updated
+- `install.md`
+  - New section: "Manage plugins in VS Code"
+- `loading.md`
+  - Content updated
+- `marketplace-reference.md`
+  - Content updated
+- `api.md`
+  - Content updated
+- `events.md`
+  - Content updated
+- `interface.md`
+  - Content updated
+- `reference.md`
+  - Content updated
+- `troubleshoot.md`
+  - Content updated
+- `org.md`
+  - Content updated
+- `relevance.md`
+  - Content updated
+- `troubleshooting.md`
+  - Content updated
+- `pr-steward-setup.md`
+  - Content updated
+- `pr-steward-troubleshooting.md`
+  - Content updated
+- `prompt-caching.md`
+  - Content updated
+- `remote-control.md`
+  - Content updated
+- `routines.md`
+  - Content updated
+- `sandboxing.md`
+  - Content updated
+- `security-guidance.md`
+  - Content updated
+- `security.md`
+  - Content updated
+- `self-hosted-environments-configuration.md`
+  - Content updated
+- `server-managed-settings.md`
+  - Content updated
+- `sessions.md`
+  - Content updated
+- `settings-reference.md`
+  - Content updated
+- `setup.md`
+  - Content updated
+- `ship-command-troubleshooting.md`
+  - Content updated
+- `skills.md`
+  - Content updated
+- `sub-agents.md`
+  - Content updated
+- `tools-reference.md`
+  - Content updated
+- `troubleshoot-install.md`
+  - Content updated
+- `troubleshooting.md`
+  - Content updated
+- `voice-dictation.md`
+  - Content updated
+- `vs-code.md`
+  - New section: "Install the VS Code extension"
+  - New section: "Start your first conversation"
+  - New section: "VS Code extension features"
+  - New section: "Sign in and check usage"
+  - Removed section: "Prerequisites"
+  - Removed section: "Install the extension"
+  - Removed section: "Get started"
+  - Removed section: "Use the prompt box"
+  - Removed section: "Customize your workflow"
+  - Removed section: "Manage plugins"
+  - Removed section: "Automate browser tasks with Chrome"
+  - Removed section: "Work with git"
+  - Removed section: "Work with Jupyter notebooks"
+  - Removed section: "Run work in the background"
+  - Removed section: "VS Code commands and shortcuts"
+  - Removed section: "Configure settings"
+  - Removed section: "Use third-party providers"
+  - Removed section: "Sign in to a Claude apps gateway"
+  - Removed section: "Use a screen reader"
+  - Removed section: "VS Code extension vs. Claude Code CLI"
+  - Removed section: "Connect to external tools with MCP"
+  - Removed section: "The built-in IDE MCP server"
+  - Removed section: "Fix common issues"
+  - Removed section: "Uninstall the extension"
+- `web-quickstart.md`
+  - Content updated
+- `worktrees.md`
+  - Content updated
+
 ## 2026-12-09
 
 ### Modified
