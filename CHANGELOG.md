@@ -2,6 +2,161 @@
 
 Documentation updates from [Claude Code docs](https://code.claude.com).
 
+## 2026-12-12
+
+### Added
+- `eval-builder.md` - Test and tune code review with /eval-builder
+- `sandbox-admin-config.md` - Require Bash sandboxing for your organization
+- `sandbox-reference.md` - Bash sandboxing reference
+- `sandbox-setup.md` - Set up Bash sandboxing
+- `sandbox-troubleshooting.md` - Troubleshoot Bash sandboxing
+
+### Modified
+- `admin-setup.md`
+  - Content updated
+- `advisor.md`
+  - Content updated
+- `agent-loop.md`
+  - Content updated
+- `claude-code-features.md`
+  - Content updated
+- `modifying-system-prompts.md`
+  - Content updated
+- `permissions.md`
+  - Content updated
+- `python.md`
+  - Content updated
+- `typescript.md`
+  - Content updated
+- `agent-view.md`
+  - Content updated
+- `approvals-classifiers.md`
+  - Content updated
+- `artifacts.md`
+  - Content updated
+- `auto-mode-config.md`
+  - Content updated
+- `best-practices.md`
+  - Content updated
+- `changelog.md`
+  - Content updated
+- `claude-apps-gateway.md`
+  - Content updated
+- `claude-code-on-the-web.md`
+  - Content updated
+- `claude-platform-on-aws.md`
+  - Content updated
+- `claude-tag.md`
+  - Content updated
+- `cli-reference.md`
+  - Content updated
+- `cloud-environments.md`
+  - Content updated
+- `code-mode.md`
+  - Content updated
+- `code-review-customize.md`
+  - Content updated
+- `code-review-local.md`
+  - New section: "Measure reviews with `/eval-builder`"
+- `commands.md`
+  - Content updated
+- `debug-your-config.md`
+  - Content updated
+- `desktop-ios-simulator.md`
+  - New section: "Test a tvOS or visionOS app"
+- `desktop.md`
+  - Content updated
+- `env-vars.md`
+  - Content updated
+- `errors.md`
+  - Content updated
+- `feature-availability.md`
+  - Content updated
+- `github-enterprise-server.md`
+  - Content updated
+- `glossary.md`
+  - Content updated
+- `headless.md`
+  - Content updated
+- `hooks-guide.md`
+  - Content updated
+- `hooks.md`
+  - Content updated
+- `interactive-mode.md`
+  - Content updated
+- `llm-gateway-protocol.md`
+  - Content updated
+- `llm-gateway.md`
+  - New section: "Keep dynamic workflows off in gateway sessions"
+- `mcp.md`
+  - Content updated
+- `memory.md`
+  - Content updated
+- `monitoring-usage.md`
+  - Content updated
+- `network-config.md`
+  - Content updated
+- `permission-modes.md`
+  - Content updated
+- `permissions.md`
+  - Content updated
+- `components.md`
+  - Content updated
+- `loading.md`
+  - Content updated
+- `manifest-reference.md`
+  - Content updated
+- `admin.md`
+  - Content updated
+- `org.md`
+  - Content updated
+- `security.md`
+  - Content updated
+- `pr-steward-troubleshooting.md`
+  - Content updated
+- `routines.md`
+  - Content updated
+- `sandbox-environments.md`
+  - Content updated
+- `sandboxing.md`
+  - New section: "When to use Bash sandboxing"
+  - New section: "Commands that Bash sandboxing covers"
+  - New section: "How permissions and sandboxing work together"
+  - New section: "Start using Bash sandboxing"
+  - Removed section: "What the sandbox restricts"
+  - Removed section: "Get started"
+  - Removed section: "Configure sandboxing"
+  - Removed section: "How sandboxing works"
+  - Removed section: "How sandboxing relates to permissions and permission modes"
+  - Removed section: "Configure the sandbox for your organization"
+  - Removed section: "Troubleshooting"
+  - Removed section: "Limitations"
+  - Removed section: "See also"
+- `security.md`
+  - Content updated
+- `server-managed-settings.md`
+  - Content updated
+- `settings-example.md`
+  - Content updated
+- `settings-reference.md`
+  - Content updated
+- `setup.md`
+  - Content updated
+- `ship-command.md`
+  - Content updated
+- `skills.md`
+  - Content updated
+- `tools-reference.md`
+  - Content updated
+- `troubleshoot-install.md`
+  - Content updated
+- `web-quickstart.md`
+  - Content updated
+- `workflows.md`
+  - Content updated
+- `worktrees.md`
+  - Content updated
+
 ## 2026-12-11
 
 ### Modified
