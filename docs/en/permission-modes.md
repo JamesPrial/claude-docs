@@ -47,6 +47,7 @@ Claude Code doesn't auto-approve the following in any mode, including `bypassPer
 * The first [file transfer](https://code.claude.com/docs/en/mcp.md#approve-files-sent-to-a-connector) from your computer to each supporting connector other than Google Drive, Gmail, and Microsoft 365
 * Recognized `rm` and `rmdir` [critical-path removals](#critical-paths) and Bash commands flagged [`Dangerous rm operation not ruled out`](#dangerous-rm-operation-not-ruled-out), apart from [those the auto mode classifier decides](#critical-path-removals-in-each-permission-mode). No allow rule or `PreToolUse` hook `"allow"` approves a critical-path removal
 * The [cross-session messaging safeguards](#skip-all-checks-with-bypasspermissions-mode)
+* Subscriptions to [MCP events](https://code.claude.com/docs/en/mcp.md#mcp-events)
 * Reads outside the working directories while [`permissions.blockReadsOutsideWorkingDirectories`](https://code.claude.com/docs/en/settings-reference#permissions-blockreadsoutsideworkingdirectories) is on: recognized file-reading Bash commands prompt even in auto mode and `bypassPermissions` mode, and so does any [unsandboxed retry](https://code.claude.com/docs/en/sandboxing.md#the-unsandboxed-retry-escape-hatch) that needs approval to run outside the sandbox. Requires Claude Code v2.1.257 or later.
 
   A command the shell parser can't trace, such as one that changes directory more than once or runs a subshell, prompts the same way even when it names no outside path. This prompt doesn't apply when the command runs in the [sandbox](https://code.claude.com/docs/en/sandboxing.md) and the sandbox enforces the block.
@@ -658,7 +659,7 @@ The following sections cover the order Claude Code evaluates an action in, how t
 >
 > [Claude Code's own classifier requests](#server-side-classifier-review) count toward your token usage on Enterprise plans. They also count on accounts that use the Claude API, [Claude Platform on AWS](https://code.claude.com/docs/en/claude-platform-on-aws.md), Amazon Bedrock, Google Cloud's Agent Platform, or Microsoft Foundry. Each request sends a portion of the transcript plus the pending action, adding a round-trip before execution.
 >
-> The classifier judges [the hosts a sandboxed command names](https://code.claude.com/docs/en/sandboxing.md#per-command-allowed-domains-in-auto-mode) together with the command in one review. Claude Code then checks that command's connections against the approved hosts without calling the classifier again.
+> The classifier judges [the hosts a sandboxed command names](https://code.claude.com/docs/en/sandbox-reference.md#per-command-allowed-domains-in-auto-mode) together with the command in one review. Claude Code then checks that command's connections against the approved hosts without calling the classifier again.
 
 ## Deny tool calls that need approval with dontAsk mode
 
@@ -678,6 +679,7 @@ An allow rule or `PreToolUse` hook can't approve these:
 * Recognized `rm` and `rmdir` [critical-path removals](#critical-paths), such as `rm -rf /` and `rm -rf ~`
 * Reads from a [network path](https://code.claude.com/docs/en/permissions.md#network-paths)
 * The first [file transfer](https://code.claude.com/docs/en/mcp.md#approve-files-sent-to-a-connector) from your computer to each supporting connector other than Google Drive, Gmail, and Microsoft 365
+* Subscriptions to [MCP events](https://code.claude.com/docs/en/mcp.md#mcp-events)
 
 [Cloud sessions](https://code.claude.com/docs/en/claude-code-on-the-web.md) ignore `defaultMode: "dontAsk"`. See [bypassPermissions](#skip-all-checks-with-bypasspermissions-mode) for details.
 
@@ -912,7 +914,7 @@ This reason means the shell may read the command differently than Claude Code di
 This command could not be checked for dangerous rm operations: the shell may read it differently than it was parsed.
 ```
 
-Claude Code handles the command as a critical-path removal [in your permission mode](#critical-path-removals-in-each-permission-mode). You can't approve the command with a `Bash` or `Bash(*)` allow rule, sandbox [auto-allow mode](https://code.claude.com/docs/en/sandboxing.md#auto-allow-mode), or a `PreToolUse` hook returning `"allow"`. Read the command, then approve the prompt. After a denial, you can run it in your shell.
+Claude Code handles the command as a critical-path removal [in your permission mode](#critical-path-removals-in-each-permission-mode). You can't approve the command with a `Bash` or `Bash(*)` allow rule, sandbox [auto-allow mode](https://code.claude.com/docs/en/sandbox-setup.md#auto-allow-mode), or a `PreToolUse` hook returning `"allow"`. Read the command, then approve the prompt. After a denial, you can run it in your shell.
 
 ### The mounted drive prompt
 

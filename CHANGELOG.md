@@ -2,6 +2,144 @@
 
 Documentation updates from [Claude Code docs](https://code.claude.com).
 
+## 2026-12-15
+
+### Added
+- `desktop-ssh-admin.md` - Manage SSH sessions for your organization
+- `desktop-ssh-troubleshooting.md` - Troubleshoot SSH sessions in Claude Desktop
+- `desktop-ssh.md` - SSH sessions in Claude Desktop
+
+### Modified
+- `admin-setup.md`
+  - Content updated
+- `python.md`
+  - Content updated
+- `secure-deployment.md`
+  - Content updated
+- `typescript.md`
+  - Content updated
+- `agent-teams.md`
+  - Content updated
+- `agent-view.md`
+  - Content updated
+- `artifacts.md`
+  - Content updated
+- `authentication.md`
+  - Content updated
+- `changelog.md`
+  - Content updated
+- `channels.md`
+  - Content updated
+- `claude-apps-gateway-config.md`
+  - Content updated
+- `claude-apps-gateway-deploy.md`
+  - Content updated
+- `claude-apps-gateway-on-aws.md`
+  - Content updated
+- `claude-apps-gateway.md`
+  - Content updated
+- `claude-code-on-the-web.md`
+  - Content updated
+- `claude-tag.md`
+  - Content updated
+- `cloud-environments.md`
+  - Content updated
+- `code-mode.md`
+  - Content updated
+- `code-review-costs.md`
+  - Content updated
+- `code-review-local.md`
+  - Content updated
+- `commands.md`
+  - Content updated
+- `deep-links.md`
+  - Content updated
+- `desktop-ios-simulator.md`
+  - Content updated
+- `desktop-quickstart.md`
+  - Content updated
+- `desktop.md`
+  - Updated section: "Enterprise configuration"
+  - Updated section: "Coming from the CLI?"
+- `env-vars.md`
+  - Content updated
+- `errors.md`
+  - Content updated
+- `feature-availability.md`
+  - Content updated
+- `gateways.md`
+  - Content updated
+- `hipaa-setup.md`
+  - New section: "Cloud sessions and Remote Control under the HIPAA configuration"
+- `legal-and-compliance.md`
+  - Content updated
+- `llm-gateway-connect.md`
+  - Content updated
+- `llm-gateway-protocol.md`
+  - New section: "Debug auto mode checks"
+- `llm-gateway-rollout.md`
+  - Content updated
+- `llm-gateway.md`
+  - Content updated
+- `managed-settings.md`
+  - Content updated
+- `mcp.md`
+  - Content updated
+- `model-config.md`
+  - Content updated
+- `monitoring-usage.md`
+  - Content updated
+- `permission-modes.md`
+  - Content updated
+- `permissions.md`
+  - Content updated
+- `anthropic-marketplaces.md`
+  - Content updated
+- `install.md`
+  - Content updated
+- `overview.md`
+  - Content updated
+- `overview.md`
+  - Content updated
+- `security.md`
+  - Content updated
+- `pr-steward-setup.md`
+  - New section: "Run PR Steward on pull requests from bots"
+- `pr-steward-troubleshooting.md`
+  - Content updated
+- `pr-steward.md`
+  - Content updated
+- `remote-control.md`
+  - Content updated
+- `routines.md`
+  - Content updated
+- `sandbox-admin-config.md`
+  - Content updated
+- `sandbox-environments.md`
+  - Content updated
+- `sandbox-setup.md`
+  - Content updated
+- `sandboxing.md`
+  - Content updated
+- `security-guidance.md`
+  - Content updated
+- `self-hosted-environments-configuration.md`
+  - Content updated
+- `self-hosted-environments-reference.md`
+  - Content updated
+- `settings-reference.md`
+  - Content updated
+- `skills.md`
+  - Content updated
+- `tools-reference.md`
+  - Content updated
+- `web-quickstart.md`
+  - Content updated
+- `workflows.md`
+  - Content updated
+- `zero-data-retention.md`
+  - Content updated
+
 ## 2026-12-14
 
 ### Modified
