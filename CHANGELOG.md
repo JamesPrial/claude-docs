@@ -2,6 +2,137 @@
 
 Documentation updates from [Claude Code docs](https://code.claude.com).
 
+## 2026-12-18
+
+### Modified
+- `admin-setup.md`
+  - Content updated
+- `agent-loop.md`
+  - Content updated
+- `python.md`
+  - Content updated
+- `todo-tracking.md`
+  - Content updated
+- `typescript.md`
+  - Content updated
+- `approvals-classifiers.md`
+  - Content updated
+- `approvals-github-rules.md`
+  - Content updated
+- `approvals-policy.md`
+  - Content updated
+- `approvals-pull-requests.md`
+  - Content updated
+- `approvals-setup.md`
+  - Content updated
+- `approvals-troubleshooting.md`
+  - Content updated
+- `authentication.md`
+  - Content updated
+- `auto-mode-classifier-billing.md`
+  - New section: "Find classifier requests in your usage data"
+- `auto-mode-config.md`
+  - Content updated
+- `champion-kit.md`
+  - Removed section: "The champion role"
+  - Removed section: "Share what you discover"
+  - Removed section: "Be the person people ask"
+  - Removed section: "Grow the circle"
+  - Removed section: "Respond to common concerns"
+  - Removed section: "Quick-reference sheet"
+- `changelog.md`
+  - Content updated
+- `chrome.md`
+  - Content updated
+- `claude-apps-gateway-config.md`
+  - Content updated
+- `claude-apps-gateway-deploy.md`
+  - Content updated
+- `claude-apps-gateway-on-aws.md`
+  - Content updated
+- `claude-apps-gateway-on-gcp.md`
+  - Content updated
+- `claude-apps-gateway-spend-limits.md`
+  - New section: "Log spend by group"
+- `claude-apps-gateway.md`
+  - Content updated
+- `claude-directory.md`
+  - Content updated
+- `claude-models-on-google-cloud-anthropic-managed.md`
+  - Content updated
+- `claude-tag.md`
+  - Content updated
+- `cloud-environments.md`
+  - Content updated
+- `code-review.md`
+  - Content updated
+- `context-window.md`
+  - Content updated
+- `costs.md`
+  - Content updated
+- `data-usage.md`
+  - Content updated
+- `desktop-ios-simulator.md`
+  - Content updated
+- `desktop-ssh-troubleshooting.md`
+  - Content updated
+- `desktop-ssh.md`
+  - Content updated
+- `desktop.md`
+  - Content updated
+- `devcontainer.md`
+  - Content updated
+- `env-vars.md`
+  - Content updated
+- `errors.md`
+  - Content updated
+- `fast-mode.md`
+  - Content updated
+- `feature-availability.md`
+  - Content updated
+- `gateways.md`
+  - Content updated
+- `google-vertex-ai.md`
+  - Content updated
+- `headless.md`
+  - Content updated
+- `hooks.md`
+  - Content updated
+- `llm-gateway-protocol.md`
+  - Content updated
+- `managed-settings.md`
+  - Content updated
+- `model-config.md`
+  - Content updated
+- `monitoring-usage.md`
+  - Content updated
+- `network-config.md`
+  - Content updated
+- `permission-modes.md`
+  - Content updated
+- `permissions.md`
+  - Content updated
+- `components.md`
+  - Content updated
+- `sandbox-admin-config.md`
+  - Content updated
+- `self-hosted-environments-deploy.md`
+  - Content updated
+- `server-managed-settings.md`
+  - Content updated
+- `sessions.md`
+  - Content updated
+- `settings-reference.md`
+  - Content updated
+- `statusline.md`
+  - Content updated
+- `tools-reference.md`
+  - Content updated
+- `troubleshooting.md`
+  - Content updated
+- `web-quickstart.md`
+  - Content updated
+
 ## 2026-12-17
 
 ### Modified
