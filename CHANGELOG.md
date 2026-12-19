@@ -2,6 +2,142 @@
 
 Documentation updates from [Claude Code docs](https://code.claude.com).
 
+## 2026-12-19
+
+### Added
+- `self-hosted-agent-proxy-credentials.md` - Credentials for the self-hosted Agent Proxy
+- `self-hosted-agent-proxy-data.md` - What the self-hosted Agent Proxy sends to Anthropic
+- `self-hosted-agent-proxy-deploy.md` - Deploy the self-hosted Agent Proxy to production
+- `self-hosted-agent-proxy-hooks.md` - Request hooks and redaction for the self-hosted Agent Proxy
+- `self-hosted-agent-proxy-reference.md` - Self-hosted Agent Proxy reference
+- `self-hosted-agent-proxy-setup.md` - Set up the self-hosted Agent Proxy
+- `self-hosted-agent-proxy-troubleshooting.md` - Update and troubleshoot the self-hosted Agent Proxy
+- `self-hosted-agent-proxy.md` - Self-hosted Agent Proxy
+
+### Modified
+- `admin-setup.md`
+  - Content updated
+- `amazon-bedrock.md`
+  - New section: "Auto mode checks"
+- `approvals-classifiers.md`
+  - Content updated
+- `approvals-github-rules.md`
+  - Content updated
+- `approvals-policy.md`
+  - Content updated
+- `approvals-pull-requests.md`
+  - Content updated
+- `approvals-setup.md`
+  - Content updated
+- `approvals-troubleshooting.md`
+  - Content updated
+- `approvals.md`
+  - Content updated
+- `auto-mode-classifier-billing.md`
+  - Content updated
+- `champion-kit.md`
+  - Content updated
+- `changelog.md`
+  - Content updated
+- `channels-reference.md`
+  - Content updated
+- `claude-apps-gateway.md`
+  - Content updated
+- `claude-models-on-google-cloud-anthropic-managed.md`
+  - New section: "Auto mode checks"
+- `claude-platform-on-aws.md`
+  - Content updated
+- `claude-projects.md`
+  - Content updated
+- `claude-ship.md`
+  - New section: "Delegate Claude Ship administration"
+- `claude-tag.md`
+  - Content updated
+- `cli-reference.md`
+  - Content updated
+- `cloud-environments.md`
+  - Content updated
+- `code-review-local.md`
+  - Content updated
+- `code-review-pull-requests.md`
+  - Content updated
+- `code-review-setup.md`
+  - Content updated
+- `code-review-troubleshooting.md`
+  - Content updated
+- `code-review.md`
+  - Content updated
+- `commands.md`
+  - Content updated
+- `computer-use.md`
+  - Content updated
+- `costs.md`
+  - Content updated
+- `desktop-ios-simulator.md`
+  - Content updated
+- `desktop.md`
+  - Content updated
+- `env-vars.md`
+  - Content updated
+- `errors.md`
+  - Content updated
+- `feature-availability.md`
+  - Content updated
+- `github-enterprise-server.md`
+  - Content updated
+- `hipaa-setup.md`
+  - Content updated
+- `llm-gateway-protocol.md`
+  - Content updated
+- `mcp.md`
+  - Content updated
+- `permission-modes.md`
+  - Content updated
+- `permissions.md`
+  - Content updated
+- `platforms.md`
+  - Content updated
+- `cli-reference.md`
+  - Content updated
+- `loading.md`
+  - Content updated
+- `manifest-reference.md`
+  - Content updated
+- `interface.md`
+  - Content updated
+- `security.md`
+  - Content updated
+- `pr-steward-pull-requests.md`
+  - Content updated
+- `pr-steward-setup.md`
+  - Content updated
+- `pr-steward-troubleshooting.md`
+  - Content updated
+- `pr-steward.md`
+  - Content updated
+- `scheduled-tasks.md`
+  - Content updated
+- `self-hosted-environments-configuration.md`
+  - Content updated
+- `self-hosted-environments-deploy.md`
+  - Content updated
+- `self-hosted-environments-identity.md`
+  - Content updated
+- `self-hosted-environments-reference.md`
+  - Content updated
+- `self-hosted-environments.md`
+  - Content updated
+- `settings-reference.md`
+  - Content updated
+- `ship-command-troubleshooting.md`
+  - Content updated
+- `ship-command.md`
+  - Content updated
+- `skills.md`
+  - Content updated
+- `workflows.md`
+  - Content updated
+
 ## 2026-12-18
 
 ### Modified
