@@ -2,6 +2,56 @@
 
 Documentation updates from [Claude Code docs](https://code.claude.com).
 
+## 2026-12-20
+
+### Modified
+- `advisor.md`
+  - Content updated
+- `permissions.md`
+  - Content updated
+- `typescript.md`
+  - Content updated
+- `approvals-classifiers.md`
+  - Content updated
+- `auto-mode-classifier-billing.md`
+  - Content updated
+- `champion-kit.md`
+  - Content updated
+- `claude-security.md`
+  - Content updated
+- `claude-tag.md`
+  - Content updated
+- `cli-reference.md`
+  - Content updated
+- `code-review-customize.md`
+  - Content updated
+- `commands.md`
+  - Content updated
+- `desktop-ssh-admin.md`
+  - Content updated
+- `desktop-ssh.md`
+  - Content updated
+- `env-vars.md`
+  - Content updated
+- `errors.md`
+  - Content updated
+- `feature-availability.md`
+  - Content updated
+- `glossary.md`
+  - Content updated
+- `google-vertex-ai.md`
+  - Content updated
+- `model-config.md`
+  - Content updated
+- `permission-modes.md`
+  - Content updated
+- `pr-steward-setup.md`
+  - Content updated
+- `settings-reference.md`
+  - Content updated
+- `terminal-config.md`
+  - Content updated
+
 ## 2026-12-19
 
 ### Added
