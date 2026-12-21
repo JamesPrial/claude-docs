@@ -2,6 +2,54 @@
 
 Documentation updates from [Claude Code docs](https://code.claude.com).
 
+## 2026-12-21
+
+### Modified
+- `best-practices.md`
+  - Content updated
+- `champion-kit.md`
+  - Content updated
+- `chrome.md`
+  - Content updated
+- `claude-directory.md`
+  - Content updated
+- `claude-projects.md`
+  - Content updated
+- `claude-tag.md`
+  - Content updated
+- `context-window.md`
+  - Content updated
+- `errors.md`
+  - Content updated
+- `glossary.md`
+  - Content updated
+- `headless.md`
+  - Content updated
+- `hooks.md`
+  - Content updated
+- `large-codebases.md`
+  - Content updated
+- `mcp.md`
+  - Content updated
+- `memory.md`
+  - Content updated
+- `model-config.md`
+  - Content updated
+- `plugin-evals.md`
+  - Content updated
+- `loading.md`
+  - Content updated
+- `troubleshooting.md`
+  - Content updated
+- `remote-control.md`
+  - Content updated
+- `self-hosted-environments-configuration.md`
+  - Content updated
+- `self-hosted-environments-reference.md`
+  - Content updated
+- `troubleshoot-install.md`
+  - Content updated
+
 ## 2026-12-20
 
 ### Modified
