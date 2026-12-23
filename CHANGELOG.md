@@ -2,6 +2,66 @@
 
 Documentation updates from [Claude Code docs](https://code.claude.com).
 
+## 2026-12-23
+
+### Modified
+- `champion-kit.md`
+  - Content updated
+- `changelog.md`
+  - Content updated
+- `claude-tag.md`
+  - Content updated
+- `code-review-costs.md`
+  - Content updated
+- `code-review-pull-requests.md`
+  - Content updated
+- `code-review-troubleshooting.md`
+  - Content updated
+- `env-vars.md`
+  - Content updated
+- `errors.md`
+  - Content updated
+- `hooks.md`
+  - Content updated
+- `managed-settings.md`
+  - Content updated
+- `mobile.md`
+  - Content updated
+- `overview.md`
+  - Content updated
+- `permission-modes.md`
+  - Content updated
+- `permissions.md`
+  - Content updated
+- `cli-reference.md`
+  - Content updated
+- `troubleshooting.md`
+  - Content updated
+- `pr-steward-pull-requests.md`
+  - Content updated
+- `pr-steward-setup.md`
+  - New section: "Skip Code Review on PR Steward's pushes"
+- `prompt-caching.md`
+  - Content updated
+- `remote-control.md`
+  - Content updated
+- `sandbox-setup.md`
+  - Content updated
+- `sessions.md`
+  - Content updated
+- `settings-reference.md`
+  - Content updated
+- `settings.md`
+  - Content updated
+- `setup.md`
+  - Content updated
+- `tools-reference.md`
+  - Content updated
+- `troubleshoot-install.md`
+  - Content updated
+- `troubleshooting.md`
+  - Content updated
+
 ## 2026-12-22
 
 ### Modified
