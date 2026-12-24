@@ -2,6 +2,88 @@
 
 Documentation updates from [Claude Code docs](https://code.claude.com).
 
+## 2026-12-24
+
+### Modified
+- `agent-loop.md`
+  - Content updated
+- `cost-tracking.md`
+  - Content updated
+- `hosting.md`
+  - Content updated
+- `permissions.md`
+  - Content updated
+- `approvals.md`
+  - Content updated
+- `auto-mode-config.md`
+  - Content updated
+- `champion-kit.md`
+  - Content updated
+- `changelog.md`
+  - Content updated
+- `claude-apps-gateway-on-aws.md`
+  - Content updated
+- `claude-apps-gateway-on-gcp.md`
+  - Content updated
+- `claude-apps-gateway.md`
+  - Content updated
+- `claude-projects.md`
+  - Content updated
+- `claude-ship.md`
+  - Content updated
+- `claude-tag.md`
+  - Content updated
+- `cli-reference.md`
+  - Content updated
+- `code-review.md`
+  - Content updated
+- `data-usage.md`
+  - Content updated
+- `devcontainer.md`
+  - Content updated
+- `features-overview.md`
+  - Content updated
+- `gateways.md`
+  - Content updated
+- `github-actions.md`
+  - Content updated
+- `headless.md`
+  - Content updated
+- `hooks.md`
+  - Content updated
+- `how-claude-code-works.md`
+  - Content updated
+- `managed-mcp.md`
+  - Content updated
+- `managed-settings.md`
+  - Content updated
+- `memory.md`
+  - Content updated
+- `interface.md`
+  - Content updated
+- `overview.md`
+  - Content updated
+- `pr-steward-pull-requests.md`
+  - Content updated
+- `pr-steward.md`
+  - Content updated
+- `prompt-caching.md`
+  - Content updated
+- `remote-control.md`
+  - Content updated
+- `routines.md`
+  - Content updated
+- `self-hosted-agent-proxy-data.md`
+  - Content updated
+- `self-hosted-agent-proxy-setup.md`
+  - Content updated
+- `self-hosted-agent-proxy.md`
+  - Content updated
+- `self-hosted-environments.md`
+  - Content updated
+- `ship-command.md`
+  - Content updated
+
 ## 2026-12-23
 
 ### Modified
