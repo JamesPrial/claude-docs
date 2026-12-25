@@ -2,6 +2,20 @@
 
 Documentation updates from [Claude Code docs](https://code.claude.com).
 
+## 2026-12-25
+
+### Modified
+- `champion-kit.md`
+  - Content updated
+- `changelog.md`
+  - Content updated
+- `claude-tag.md`
+  - Content updated
+- `desktop-ios-simulator.md`
+  - Content updated
+- `remote-control.md`
+  - Content updated
+
 ## 2026-12-24
 
 ### Modified
