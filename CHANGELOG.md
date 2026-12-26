@@ -2,6 +2,32 @@
 
 Documentation updates from [Claude Code docs](https://code.claude.com).
 
+## 2026-12-26
+
+### Modified
+- `champion-kit.md`
+  - Content updated
+- `claude-projects.md`
+  - Content updated
+- `claude-tag.md`
+  - Content updated
+- `desktop.md`
+  - Content updated
+- `managed-mcp.md`
+  - Content updated
+- `managed-settings.md`
+  - Content updated
+- `mcp.md`
+  - Content updated
+- `permissions.md`
+  - Content updated
+- `loading.md`
+  - Content updated
+- `server-managed-settings.md`
+  - Content updated
+- `worktrees.md`
+  - Content updated
+
 ## 2026-12-25
 
 ### Modified
