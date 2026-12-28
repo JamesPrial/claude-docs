@@ -2,6 +2,84 @@
 
 Documentation updates from [Claude Code docs](https://code.claude.com).
 
+## 2026-12-28
+
+### Modified
+- `admin-setup.md`
+  - Content updated
+- `configuration.md`
+  - Content updated
+- `hooks.md`
+  - Content updated
+- `permissions.md`
+  - Content updated
+- `python.md`
+  - Content updated
+- `sessions.md`
+  - Content updated
+- `typescript.md`
+  - Content updated
+- `user-input.md`
+  - Content updated
+- `agent-teams.md`
+  - Content updated
+- `champion-kit.md`
+  - Content updated
+- `checkpointing.md`
+  - Content updated
+- `claude-directory.md`
+  - Content updated
+- `claude-projects.md`
+  - Content updated
+- `claude-tag.md`
+  - Content updated
+- `cli-reference.md`
+  - Content updated
+- `cloud-environments.md`
+  - Content updated
+- `commands.md`
+  - Content updated
+- `desktop.md`
+  - Content updated
+- `fast-mode.md`
+  - Content updated
+- `hooks-guide.md`
+  - Content updated
+- `hooks.md`
+  - Content updated
+- `interactive-mode.md`
+  - Content updated
+- `managed-settings.md`
+  - Content updated
+- `mcp.md`
+  - Content updated
+- `monitoring-usage.md`
+  - Removed section: "Backend considerations"
+- `permission-modes.md`
+  - Content updated
+- `cli-reference.md`
+  - Content updated
+- `create.md`
+  - Content updated
+- `org.md`
+  - Content updated
+- `publish.md`
+  - Content updated
+- `security.md`
+  - Content updated
+- `remote-control.md`
+  - Content updated
+- `routines.md`
+  - Content updated
+- `sessions.md`
+  - Content updated
+- `sub-agents.md`
+  - Content updated
+- `tools-reference.md`
+  - Content updated
+- `troubleshoot-install.md`
+  - Content updated
+
 ## 2026-12-27
 
 ### Modified
