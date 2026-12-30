@@ -2,6 +2,18 @@
 
 Documentation updates from [Claude Code docs](https://code.claude.com).
 
+## 2026-12-30
+
+### Modified
+- `claude-tag.md`
+  - Content updated
+- `desktop-ios-simulator.md`
+  - Content updated
+- `sandbox-admin-config.md`
+  - Content updated
+- `settings-reference.md`
+  - Content updated
+
 ## 2026-12-29
 
 ### Modified
