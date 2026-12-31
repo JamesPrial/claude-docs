@@ -2,6 +2,14 @@
 
 Documentation updates from [Claude Code docs](https://code.claude.com).
 
+## 2026-12-31
+
+### Modified
+- `champion-kit.md`
+  - Content updated
+- `claude-tag.md`
+  - Content updated
+
 ## 2026-12-30
 
 ### Modified
