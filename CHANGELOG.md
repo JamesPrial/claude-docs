@@ -2,6 +2,26 @@
 
 Documentation updates from [Claude Code docs](https://code.claude.com).
 
+## 2027-01-02
+
+### Modified
+- `artifacts.md`
+  - Content updated
+- `champion-kit.md`
+  - Content updated
+- `claude-tag.md`
+  - Content updated
+- `code-review-setup.md`
+  - Content updated
+- `errors.md`
+  - Content updated
+- `pr-steward-pull-requests.md`
+  - Content updated
+- `server-managed-settings.md`
+  - Content updated
+- `web-quickstart.md`
+  - Content updated
+
 ## 2027-01-01
 
 ### Modified
